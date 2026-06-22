@@ -1,0 +1,153 @@
+.main {
+    margin-left: 0;
+    margin-top: 0;
+    padding: 24px 20px;
+    min-height: 100vh;
+    background: transparent;
+}
+
+/* ================= CARD ================= */
+.card-container {
+    display: flex;
+    gap: 22px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+    padding: 22px;
+    margin: -18px 0 12px;
+    border-radius: 22px;
+    color: #fff;
+    transition: transform .22s ease, box-shadow .22s ease;
+    box-shadow: 0 16px 40px rgba(18, 38, 63, 0.12);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 60px rgba(18, 38, 63, 0.16);
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 8px;
+}
+
+.card h2 {
+    font-size: 32px;
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.card .kicker {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+
+.card small {
+    display: block;
+    opacity: 0.85;
+}
+
+.blue {
+    background: linear-gradient(135deg, #3b7bd3, #6fa3ff);
+}
+
+.teal {
+    background: linear-gradient(135deg, #16a085, #48e5c2);
+}
+
+.dark {
+    background: linear-gradient(135deg, #263445, #50667f);
+}
+
+/* ================= DONUT CHART ================= */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.chart-grid .chart-box {
+    height: 360px;
+}
+
+/* ================= BAR CHART ================= */
+.chart-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    margin-bottom: 28px;
+}
+
+.chart-bar .chart-box {
+    width: 100%;
+    min-height: 420px;
+}
+
+/* ================= BOX ================= */
+.chart-box {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 18px 44px rgba(15, 53, 103, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(13, 110, 253, 0.08);
+}
+
+.chart-box:hover {
+    transform: translateY(-3px);
+}
+
+.chart-box h3,
+.chart-box h4 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #18385f;
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+}
+
+.chart-box h4 {
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+    color: #4a637d;
+}
+
+/* ================= CANVAS ================= */
+.chart-box canvas {
+    width: 100% !important;
+}
+
+.chart-grid canvas {
+    height: 260px !important;
+}
+
+.chart-bar canvas {
+    height: 360px !important;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+    .main {
+        margin-left: 0;
+        margin-top: 0;
+        padding: 20px 16px;
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+}

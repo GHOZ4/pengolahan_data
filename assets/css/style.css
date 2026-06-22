@@ -1,0 +1,52 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f9;
+}
+
+/* LAYOUT */
+.main {
+    margin-left: 0;
+    padding: 20px 20px 40px;
+}
+
+/* CONTENT */
+.content {
+    padding-bottom: 40px;
+}
+
+/* BUTTON */
+.btn {
+    padding: 8px 14px;
+    background: #002C5F;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #001F40;
+}
+
+small{
+    display:block;
+    margin-bottom:5px;
+    color:#555;
+}
+
+/* TABLE WRAPPER (dipakai banyak halaman) */
+.table-wrapper {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    overflow-x: auto;
+}
